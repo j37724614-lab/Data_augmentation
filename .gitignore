@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+
+# Local datasets, nested repos, and trained weights.
+fitness_action_recognition/
+models/
+__MACOSX/
+
+# Large generated record files.
+raw_feature_min_range_records.csv
+scaling_norm_range_records.csv
+
+# Keep only summary artifacts from the FID output root.
+outputs/benchpress_augmentation_test/*/
+

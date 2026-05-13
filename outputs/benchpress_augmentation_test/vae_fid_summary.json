@@ -1,0 +1,3047 @@
+{
+  "metric": "vae_encoder_fid",
+  "feature_space": "vae.Encoder latent sequence",
+  "notes": [
+    "Each latent position is treated as one sample.",
+    "The encoder replaces image FID's InceptionV3 feature extractor.",
+    "This is a Frechet distance over VAE latent features, not image Inception FID."
+  ],
+  "root": "/home/jeter/data_augmentation/outputs/benchpress_augmentation_test",
+  "config": "/home/jeter/data_augmentation/config/benchpress.yaml",
+  "weights": "/home/jeter/data_augmentation/models/benchpress/final_model.pth",
+  "device": "cpu",
+  "num_sample_dirs": 100,
+  "methods": [
+    "jitter",
+    "scaling",
+    "window_warp"
+  ],
+  "pooled_results": [
+    {
+      "method": "jitter",
+      "num_original_latent_samples": 12800,
+      "num_augmented_latent_samples": 12800,
+      "num_samples_compared": 100,
+      "latent_dim": 64,
+      "fid_vae": 0.9170316119798372
+    },
+    {
+      "method": "scaling",
+      "num_original_latent_samples": 12800,
+      "num_augmented_latent_samples": 12800,
+      "num_samples_compared": 100,
+      "latent_dim": 64,
+      "fid_vae": 0.9661295810692536
+    },
+    {
+      "method": "window_warp",
+      "num_original_latent_samples": 12800,
+      "num_augmented_latent_samples": 12800,
+      "num_samples_compared": 100,
+      "latent_dim": 64,
+      "fid_vae": 3.6098429026733356
+    }
+  ],
+  "per_sample_results": [
+    {
+      "sample_id": "correct_subject_1_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2871105868744053
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.8134233515211235
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.3174364041788067
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3587449265105533
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.841801346934517
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0300631195568712
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2706725588377594
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.471249769714632
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 44.63232816171512
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9892966783718293
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 9.48463524039289
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 17.277721750167984
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.326698051087078
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.212565518568226
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 31.730162202784413
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.9064902650889053
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.49826560225392313
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 318.90391419470143
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1141004614346457
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.937764163807515
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.370914399063622
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8817848784728994
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.77748118933232
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.885747200894912
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9923133567608602
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.960215090866768
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.699059996031792
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0603187820015592
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.7317643939040863
+    },
+    {
+      "sample_id": "correct_subject_1_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 454.38139041215436
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0631246757875488
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.084906261744436
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4216575841774102
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.8373369457949593
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.0614785684474555
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 30.912997630478912
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1873049892510608
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3875081347623563
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 43.05715189997318
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2831991239909257
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9958357791738308
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 12.523547342208985
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3018026992685918
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.167916206934933
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.075109801031431
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9600893304295823
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6891127211947605
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 167.03840634466815
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4548724356955063
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.736563115221543
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.0446475072412795
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3001940050598932
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.816851243896508
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.031430374512638
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2283629302810368
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.580453651881271
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 100.35849495311959
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8421533531268324
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.49447521276351836
+    },
+    {
+      "sample_id": "correct_subject_2_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.2052774297503674
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 23.734803126548286
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 21.618496814771788
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 150.59300305905708
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5389177525394189
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.171216335480494
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 80.77018532550028
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 44.92781383600777
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 50.07194067308228
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 178.78670123321172
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 18.587082274707427
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 35.304821307472594
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 41.042206456193526
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 12.512107952386941
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 16.57151170675934
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 20.616333741434573
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.5856480950678815
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.896383628431067
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 112.36483566754032
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 10.427383281527
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 12.09732083502604
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 28.835954493237296
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 12.98156427658978
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 13.666274660139607
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 342.7788527788871
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.575783336773384
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.7682174193996616
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 85.00643912666965
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.8618178649794572
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 12.751642613518925
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 56.18261019414422
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_1",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 18.703153870126698
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_1",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 24.835118735307333
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_1",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 18.771685449259166
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_10",
+      "method": "jitter",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2424416040448705
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_10",
+      "method": "scaling",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.275405334679817
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_10",
+      "method": "window_warp",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 217.695909417067
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_11",
+      "method": "jitter",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.247477135644658
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_11",
+      "method": "scaling",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.3073711494325835
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_11",
+      "method": "window_warp",
+      "num_original_frames": 57,
+      "num_augmented_frames": 57,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 19.48219069904917
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_12",
+      "method": "jitter",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 10.277476263012431
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_12",
+      "method": "scaling",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 19.96744308889174
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_12",
+      "method": "window_warp",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 56.68070839143002
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_2",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 17.523638748098165
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_2",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 28.963392464758726
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_2",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 14.649173627331038
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_3",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 20.302312022242404
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_3",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 35.58334669089891
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_3",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 23.79843936026373
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_4",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 22.603016905773984
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_4",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 30.86824715038165
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_4",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 257.64188969124007
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_5",
+      "method": "jitter",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 30.972058912295324
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_5",
+      "method": "scaling",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 34.08560778709398
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_5",
+      "method": "window_warp",
+      "num_original_frames": 61,
+      "num_augmented_frames": 61,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 77.0121619026977
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_6",
+      "method": "jitter",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.375149453844642
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_6",
+      "method": "scaling",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 10.27137541834054
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_6",
+      "method": "window_warp",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 11.943991504231235
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_7",
+      "method": "jitter",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.100088144890833
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_7",
+      "method": "scaling",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.8177023760708835
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_7",
+      "method": "window_warp",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 33.21749618789909
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_8",
+      "method": "jitter",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.550387372699333
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_8",
+      "method": "scaling",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 14.774280215222461
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_8",
+      "method": "window_warp",
+      "num_original_frames": 59,
+      "num_augmented_frames": 59,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 9.533836660775705
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_9",
+      "method": "jitter",
+      "num_original_frames": 60,
+      "num_augmented_frames": 60,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.172940567346814
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_9",
+      "method": "scaling",
+      "num_original_frames": 60,
+      "num_augmented_frames": 60,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 19.939330775225244
+    },
+    {
+      "sample_id": "correct_subject_3_exp1_relabeled1_9",
+      "method": "window_warp",
+      "num_original_frames": 60,
+      "num_augmented_frames": 60,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 59.49115494981015
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.7014706915233546
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.7109191663184902
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 302.80671486279607
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5198846059174684
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.878506314857077
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 183.3330788361527
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_11",
+      "method": "jitter",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1304276136015687
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_11",
+      "method": "scaling",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.936047307683111
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_11",
+      "method": "window_warp",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 15.06767879274048
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_12",
+      "method": "jitter",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8920080467360094
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_12",
+      "method": "scaling",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.590862356575599
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_12",
+      "method": "window_warp",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 20.466499460790146
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2107911722341669
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.781018972390484
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 102.36816721112154
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1949935000229743
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.394244392087785
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 23.90379372048119
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8703119859883373
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.1862145312770735
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 23.183829179433815
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8250582539931202
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.7670760619239445
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 52,
+      "num_augmented_frames": 52,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 26.9223341931056
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1168034325637564
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4592494553762663
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 18.225709927752177
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5774613764660899
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.708790954486176
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 48,
+      "num_augmented_frames": 48,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.194362795349662
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 50,
+      "num_augmented_frames": 50,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6473551505114301
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 50,
+      "num_augmented_frames": 50,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 10.631181091284816
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 50,
+      "num_augmented_frames": 50,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 266.2037097036882
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9228002310210286
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 13.457225865753571
+    },
+    {
+      "sample_id": "correct_subject_4_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 14.43245934173683
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1683300991362557
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6107653944181948
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 167.9123312739548
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3768395116003376
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.077335323263469
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 135.17267596531929
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8347357788152294
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.7580574640546729
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 34.79847832946052
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5763998089514644
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.31440799488882476
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 62.158723800583175
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 37,
+      "num_augmented_frames": 37,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5482081141244635
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 37,
+      "num_augmented_frames": 37,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.2175446495011784
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 37,
+      "num_augmented_frames": 37,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1106750162907701
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3270570032545947
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.84164557506665
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.103833921403748
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6658459895697888
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.85557324419824
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 24.757768000059514
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.6019841383613311
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1759962731466658
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 259.82253137895896
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.9575580287646517
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.428030718981972
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.5569979800675355
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9845160433214915
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9584748174074775
+    },
+    {
+      "sample_id": "correct_subject_5_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 47,
+      "num_augmented_frames": 47,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.19158289662846073
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3636322689908411
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.280346501092936
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 55,
+      "num_augmented_frames": 55,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 507.3421131929372
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.211220936733298
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.611208133510445
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 40,
+      "num_augmented_frames": 40,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 17.062136305269632
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.8976907094920534
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.254648169410757
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 46,
+      "num_augmented_frames": 46,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.724635656980354
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2663932691084483
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 10.044119078467702
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 44,
+      "num_augmented_frames": 44,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.2880536371376365
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3716462859438252
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.168010945028982
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 229.1326523232583
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.7797346927518447
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0128633111435192
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 138.1350754054165
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6540753715344181
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.0172625027353206
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 42,
+      "num_augmented_frames": 42,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 210.0753905310048
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9830530463159448
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.76357838052445
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 22.99263809625154
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 45,
+      "num_augmented_frames": 45,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.6481643969200377
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 45,
+      "num_augmented_frames": 45,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.2279614338294778
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 45,
+      "num_augmented_frames": 45,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 23.682601593352047
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 43,
+      "num_augmented_frames": 43,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8165099938250933
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 43,
+      "num_augmented_frames": 43,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.236536934081414
+    },
+    {
+      "sample_id": "correct_subject_6_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 43,
+      "num_augmented_frames": 43,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 41.990598693007996
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 76,
+      "num_augmented_frames": 76,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9411498172403299
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 76,
+      "num_augmented_frames": 76,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.40332670370571577
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 76,
+      "num_augmented_frames": 76,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.6558081497769308
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_10",
+      "method": "jitter",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.7379483737840928
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_10",
+      "method": "scaling",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.5265534925729298
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_10",
+      "method": "window_warp",
+      "num_original_frames": 71,
+      "num_augmented_frames": 71,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 53.32439142097701
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4477845267992961
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3485027993638141
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.838627976769658
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.6115239410373761
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.28425650082590437
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 19.037023655718258
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1167633990880859
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.5586721867657616
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 67,
+      "num_augmented_frames": 67,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.723129778146358
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_5",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3688895751847667
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_5",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.1285823719872496
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_5",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.8823911331423915
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_6",
+      "method": "jitter",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9228713686238734
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_6",
+      "method": "scaling",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.4977889716528807
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_6",
+      "method": "window_warp",
+      "num_original_frames": 64,
+      "num_augmented_frames": 64,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 61.40309090443088
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_7",
+      "method": "jitter",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.4003664274086987
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_7",
+      "method": "scaling",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8683735273089042
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_7",
+      "method": "window_warp",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.34684715239927755
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_8",
+      "method": "jitter",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1757814269321898
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_8",
+      "method": "scaling",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.415475882678038
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_8",
+      "method": "window_warp",
+      "num_original_frames": 58,
+      "num_augmented_frames": 58,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 16.52964772452424
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_9",
+      "method": "jitter",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0879725247141323
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_9",
+      "method": "scaling",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.5059389822281446
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_9",
+      "method": "window_warp",
+      "num_original_frames": 53,
+      "num_augmented_frames": 53,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 13.037279982172095
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_1",
+      "method": "jitter",
+      "num_original_frames": 84,
+      "num_augmented_frames": 84,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.8124597766864099
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_1",
+      "method": "scaling",
+      "num_original_frames": 84,
+      "num_augmented_frames": 84,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4080909977210467
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_1",
+      "method": "window_warp",
+      "num_original_frames": 84,
+      "num_augmented_frames": 84,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.1914441778480978
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_10",
+      "method": "jitter",
+      "num_original_frames": 72,
+      "num_augmented_frames": 72,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3250666925305268
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_10",
+      "method": "scaling",
+      "num_original_frames": 72,
+      "num_augmented_frames": 72,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.8766231102144957
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_10",
+      "method": "window_warp",
+      "num_original_frames": 72,
+      "num_augmented_frames": 72,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 9.325597323166221
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_11",
+      "method": "jitter",
+      "num_original_frames": 75,
+      "num_augmented_frames": 75,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0419225933346752
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_11",
+      "method": "scaling",
+      "num_original_frames": 75,
+      "num_augmented_frames": 75,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.057941999830291
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_11",
+      "method": "window_warp",
+      "num_original_frames": 75,
+      "num_augmented_frames": 75,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.2020226062495567
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_12",
+      "method": "jitter",
+      "num_original_frames": 81,
+      "num_augmented_frames": 81,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.7013932644704255
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_12",
+      "method": "scaling",
+      "num_original_frames": 81,
+      "num_augmented_frames": 81,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 7.639749562777979
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_12",
+      "method": "window_warp",
+      "num_original_frames": 81,
+      "num_augmented_frames": 81,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.26004349418599304
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_2",
+      "method": "jitter",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.112133749140412
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_2",
+      "method": "scaling",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.626170447352706
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_2",
+      "method": "window_warp",
+      "num_original_frames": 66,
+      "num_augmented_frames": 66,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.3252134160857167
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_3",
+      "method": "jitter",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4380433370247374
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_3",
+      "method": "scaling",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 6.090454406188201
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_3",
+      "method": "window_warp",
+      "num_original_frames": 56,
+      "num_augmented_frames": 56,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 28.871851305650125
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_4",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.30281561627271
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_4",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 3.559169488456064
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_4",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5468682648734102
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_5",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9710970289934266
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_5",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.927068938145567
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_5",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 17.688755174813195
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_6",
+      "method": "jitter",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.1449907570904543
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_6",
+      "method": "scaling",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 5.820068910539703
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_6",
+      "method": "window_warp",
+      "num_original_frames": 62,
+      "num_augmented_frames": 62,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 127.07364791357486
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_7",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.3239045759883084
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_7",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.06951243918229
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_7",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 4.787230804178762
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_8",
+      "method": "jitter",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0833665909076444
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_8",
+      "method": "scaling",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.4586035979918961
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_8",
+      "method": "window_warp",
+      "num_original_frames": 63,
+      "num_augmented_frames": 63,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.01761639429241768
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_9",
+      "method": "jitter",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.0951189555207748
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_9",
+      "method": "scaling",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9677018150741787
+    },
+    {
+      "sample_id": "correct_subject_7_exp1_relabeled1_9",
+      "method": "window_warp",
+      "num_original_frames": 65,
+      "num_augmented_frames": 65,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.09941508588781289
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_1",
+      "method": "jitter",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.5053847895978834
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_1",
+      "method": "scaling",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.994700996485335
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_1",
+      "method": "window_warp",
+      "num_original_frames": 41,
+      "num_augmented_frames": 41,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 58.04422212948157
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_2",
+      "method": "jitter",
+      "num_original_frames": 36,
+      "num_augmented_frames": 36,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.4560638604689302
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_2",
+      "method": "scaling",
+      "num_original_frames": 36,
+      "num_augmented_frames": 36,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 8.076175234537004
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_2",
+      "method": "window_warp",
+      "num_original_frames": 36,
+      "num_augmented_frames": 36,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.0
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_3",
+      "method": "jitter",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.7784149627477746
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_3",
+      "method": "scaling",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 2.4770878027557046
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_3",
+      "method": "window_warp",
+      "num_original_frames": 38,
+      "num_augmented_frames": 38,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1122.1610744287045
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_4",
+      "method": "jitter",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 0.9757385803095531
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_4",
+      "method": "scaling",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 1.2165432644342218
+    },
+    {
+      "sample_id": "correct_subject_8_exp1_4",
+      "method": "window_warp",
+      "num_original_frames": 39,
+      "num_augmented_frames": 39,
+      "num_original_latent_samples": 128,
+      "num_augmented_latent_samples": 128,
+      "latent_dim": 64,
+      "fid_vae": 174.46527976755715
+    }
+  ]
+}
